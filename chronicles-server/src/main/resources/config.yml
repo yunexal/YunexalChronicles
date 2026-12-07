@@ -1,0 +1,21 @@
+node-id: "kingdoms-1"
+
+postgres:
+  jdbc-url: "jdbc:postgresql://127.0.0.1:5432/chronicles"
+  username: "chronicles"
+  password: "CHANGE_ME_DB_PASSWORD"
+
+redis:
+  host: "127.0.0.1"
+  port: 6379
+  password: "CHANGE_ME_REDIS_PASSWORD"
+
+telemetry:
+  http-port: 8095
+
+simulation:
+  # WorldBox-style start: 80 small empty-handed pioneer colonies (~12 survivors each = 960 pioneers)
+  # growing organically via real gathering, building, and reproduction up to MAX_WORLD_BOTS = 20,000!
+  initial-seed-kingdoms: 80
+  initial-seed-bots: 960
+  max-tier0-physical-bots: 80

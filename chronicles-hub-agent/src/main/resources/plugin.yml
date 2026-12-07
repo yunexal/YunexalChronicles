@@ -1,0 +1,9 @@
+name: YunexalChroniclesHub
+version: 1.0.0
+main: com.yunexal.chronicles.hub.ChroniclesHubPlugin
+api-version: '1.21'
+description: Hub live telemetry overlay and portal connector for Yunexal Chronicles
+commands:
+  chroniclesstatus:
+    description: View live Yunexal Chronicles population and kingdom telemetry
+    usage: /chroniclesstatus [join]

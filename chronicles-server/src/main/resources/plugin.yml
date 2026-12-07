@@ -1,0 +1,27 @@
+name: YunexalChronicles
+version: 1.0.0
+main: com.yunexal.chronicles.server.YunexalChroniclesPlugin
+api-version: "1.21"
+authors:
+  - YunexalArchitect
+description: Autonomous 20,000-Citizen Data-Oriented Living Continent for Yunexal Network (kingdoms-1)
+
+commands:
+  vision:
+    description: Visual toggle for kingdom borders, live citizen walking paths, and overhead citizen thoughts
+    usage: /vision [all|borders|paths|thoughts|focus|status|off]
+    aliases: [borders, mind, radar, watch, dumky]
+  dossier:
+    description: Inspect looked-at or nearest citizen's dynasty, traits, job, goal, live thoughts, and rumors
+    usage: /dossier [agentId]
+  psyop:
+    description: Open the Tavern Bribery & Forged Rumor PSYOP menu
+    usage: /psyop
+  chronicles-admin:
+    description: Yunexal Chronicles administrative diagnostics, 20k continent seeding, and synchronous DB flush
+    usage: /chronicles-admin <status|seed-continent|force-flush>
+    permission: yunexal.chronicles.admin
+
+permissions:
+  yunexal.chronicles.admin:
+    default: op
